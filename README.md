@@ -1,8 +1,10 @@
 <h1 align="center">Привет, я Алексей! 👋</h1>
 <p align="center">
-  <b>Backend Developer & Systems Engineer</b> | Go • Python • C++
+  <b>Python Backend • AI / RAG Engineer • Data & Systems</b>
   <br>
-  Студент МАИ • Системное программирование • Высоконагруженные сервисы • AI-агенты и Offline RAG
+  Python • SQL (PostgreSQL) • FastAPI • Offline RAG / LLM • C++ • Go
+  <br>
+  <i>Open to work: full-time (40 ч/нед), Москва / гибрид / удалённо</i>
 </p>
 
 <p align="center">
@@ -15,10 +17,10 @@
 
 ### 🚀 Обо мне
 
-* 🎓 **Образование:** Студент **МАИ** (Фундаментальная информатика и информационные технологии). Выпускник специализированных программ **VK Education** (Системное программирование на C/C++, Linux, IPC, сокеты) и **Яндекс Лицея** (Go).
-* ⚙️ **Фокус:** Разработка отказоустойчивых backend-сервисов, проектирование баз данных и системного ПО, внедрение автономных и безопасных offline AI-агентов/пайплайнов.
-* 💻 **Среда:** Основная ОС — **Ubuntu**. Приверженец Unix-way, строгой типизации, чистого масштабируемого кода и автоматизации рутины.
-* 🧠 **Алгоритмы:** Регулярная практика структур данных и алгоритмов (Blind75, NeetCode Roadmap).
+* ⚙️ **Фокус:** Асинхронные backend-сервисы на Python, проектирование и аналитика БД (PostgreSQL), автономные offline AI/RAG-пайплайны и системное программирование.
+* 🎓 **Образование и курсы:** **МАИ** («Фундаментальная информатика и ИТ»), **Яндекс Практикум** (Backend Python), **VK Education** (Системное программирование: C/C++, Linux, IPC, сокеты), **Яндекс Лицей** (Go).
+* 💻 **Подход:** Основная ОС - **Ubuntu**. Люблю чистую архитектуру, воспроизводимые сборки в Docker, строгую типизацию и автоматизацию рутины.
+* 🧠 **Алгоритмы:** Регулярная практика алгоритмов и структур данных (NeetCode / Blind 75 + практика по олимпиадному программированию в МАИ).
 
 ---
 
@@ -28,12 +30,11 @@
 
 | Категория | Стек и технологии |
 | :--- | :--- |
-| **Языки** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Backend & Architecture** | `FastAPI` `Gin` `Django` `Clean Architecture` `gRPC` `REST API` `SQLAlchemy` |
-| **Базы данных & Очереди** | `PostgreSQL` `ClickHouse` `Redis` `pgvector` `Apache Kafka` `RabbitMQ` `SQLite` |
-| **Системная разработка** | `Linux IPC` `POSIX Threads` `Memory Management` `GDB` `Valgrind` `CMake / Make` |
-| **AI & LLM Ops** | `Offline RAG` `pgvector` `Semantic Search` `llama.cpp (GGUF)` `ONNX Runtime` `PaddleOCR` `rubert-tiny2` |
-| **DevOps & Tooling** | `Docker` `Kubernetes` `GitHub Actions` `Prometheus` `Grafana` `n8n (Self-hosted)` |
+| **Языки** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
+| **Backend & API** | `FastAPI` `Django` `REST API` `Swagger / OpenAPI` `Asyncio` `SQLAlchemy` `Alembic` `Pytest` `Clean Architecture` |
+| **Базы данных & Очереди** | `PostgreSQL 17` `PL/pgSQL` `Window Functions` `pgvector` `SQLite (WAL)` `Redis` `Celery` `RabbitMQ` |
+| **AI / ML & Data** | `Offline RAG` `Sentence-Transformers (rubert-tiny2)` `PaddleOCR` `ONNX Runtime` `llama.cpp (GGUF)` `Pandas` `NumPy` `SciPy` `Matplotlib` `Jupyter` |
+| **Systems & DevOps** | `Docker` `Docker Compose` `Linux (Ubuntu)` `GitHub Actions` `PyInstaller` `CMake` `GDB` `Valgrind` `POSIX Threads` |
 
 </div>
 
@@ -41,46 +42,48 @@
 
 ### 💼 Избранные проекты
 
-#### ⚡ Systems & Low-Level
+#### 🤖 AI, Offline RAG & Document Pipelines
 
-* **[Custom Relational DBMS & Storage Engine](https://github.com/Alezovv/cw_database)** *(C++14, Algorithms, File I/O)*
-  * Файловая реляционная СУБД с нуля с собственным SQL-парсером (DDL/DML) и REPL-консолью.
-  * Реализовал самобалансирующееся **`B*+-дерево`** для индексации полей: ускорил выборки `SELECT ... WHERE` с `O(n)` до `O(log n)` через прямое файловое смещение (offsets) без дублирования данных.
-  * Внедрил механизм **String Interning** (паттерн Flyweight) для снижения оверхеда RAM при аллокациях строк.
+* **[DocumentRegistry](https://github.com/Alezovv/document-registry)** *(Python 3.12, PySide6, PaddleOCR ONNX, RuBERT, llama.cpp, SQLite WAL)*
+  * Автономное (offline-first) приложение для распознавания сканов/PDF и структурированного учёта документов без облачных API.
+  * Пайплайн: `PyMuPDF` → `PaddleOCR (ONNX Runtime)` → `RuBERT / llama.cpp (GGUF)` → `SQLite (WAL)`. Внедрены Memory Governor, дедупликация (SHA-256), экспорт в Excel/CSV и автообновление с откатом.
+* **[Smart Procurement Service](https://github.com/Alezovv/RosEltorg)** *(FastAPI, PostgreSQL pgvector, rubert-tiny2, Docker)*
+  * Сервис семантического подбора закупок под сложные номенклатуры (хакатон **RosEltorg 2026**).
+  * Двухэтапный **Offline RAG**: векторный поиск Top-K (`pgvector`, `ivfflat`) с пред-фильтрацией по ОКПД2 → реранжирование через `rubert-tiny2`. Модели предкэшированы в Docker-образе, экспорт отчётов в `.xlsx`.
 
-#### 🤖 AI & High-Performance Pipelines
+#### 🌐 Backend & Distributed Services
 
-* **[Smart Procurement Service](https://github.com/Alezovv/RosEltorg)** *(FastAPI, PostgreSQL, pgvector, rubert-tiny2)*
-  * Интеллектуальный сервис подбора тендеров под сложные номенклатуры (победный/финальный кейс хакатона **RosEltorg 2026**).
-  * **Offline RAG:** Двухэтапный семантический поиск (Top-K через `pgvector` $\rightarrow$ кросс-энкодер реранжинг через `rubert-tiny2`) без внешних API. Модели вшиты в Docker-образ.
-* **[DocumentRegistry](https://github.com/Alezovv/document-registry)** *(Python 3.12, ONNX, llama.cpp, SQLite, PyInstaller)*
-  * Автономный offline-комбайн для обработки и семантического анализа входящих сканов/PDF.
-  * Локальный пайплайн: `PyMuPDF` $\rightarrow$ `PaddleOCR` (ONNX Runtime, только при отсутствии текстового слоя) $\rightarrow$ структурированное извлечение сущностей через `llama.cpp (GGUF)`. Упакован в полностью standalone Windows-бинарник.
+* **[PriceTracker API](https://github.com/Alezovv/PRICETRACKER_API)** *(FastAPI, Celery, Redis, PostgreSQL, Alembic, Docker Compose)*
+  * Асинхронный сервис мониторинга котировок (CoinGecko) с планировщиком `Celery (beat + worker)`, кэшированием в `Redis` (TTL), Swagger/OpenAPI и отдельным `migrator`-сервисом Alembic.
+* **[Contract Accounting API](https://github.com/Alezovv/contract-accounting-api)** *(FastAPI, SQLAlchemy, PostgreSQL, Alembic, Docker)*
+  * REST API для учёта договоров, взаиморасчётов с контрагентами и контроля дебиторской задолженности.
 
-#### 🌐 Distributed & Backend
+#### 📊 Data Analysis, ML & SQL
 
-* **[PriceTracker API](https://github.com/Alezovv/PRICETRACKER_API)** *(FastAPI, Celery, Redis, PostgreSQL)*
-  * Асинхронный сервис сбора котировок с планировщиком `Celery Beat` и кэшированием в `Redis` (TTL) для устранения оверхеда и рейт-лимитов внешних API.
-* **[Contract Accounting API](https://github.com/Alezovv/contract-accounting-api)** *(FastAPI, SQLAlchemy, PostgreSQL)*
-  * Сервис учета дебиторской задолженности, договоров и взаиморасчетов для малого бизнеса с валидацией транзакций.
+* **[ML & Data Analysis Labs](https://github.com/Alezovv/mai_labs_machine_learning)** *(Python, Pandas, NumPy, Matplotlib, Jupyter)*
+  * Воспроизводимые исследования: EDA и визуализация, модели скоринга (**RiskScore** — линейная регрессия, **LoanApproved** — классификация и ансамбли), собственный модуль `DecisionTree`, кластеризация и понижение размерности.
+* **[PostgreSQL 17 Analytical SQL & DB Design](https://github.com/Alezovv/db-labs)** *(PostgreSQL 17, PL/pgSQL, Docker)*
+  * Проектирование БД медицинской ИС и аналитический слой: оконные функции (Window Functions), `VIEW`, `MATERIALIZED VIEW` и процедуры на `PL/pgSQL`.
 
-#### 📐 Math & Computer Graphics
+#### ⚡ Systems, Cryptography & Simulation
 
+* **[Custom Relational DBMS & Storage Engine](https://github.com/Alezovv/cw_database)** *(C++14, B\*+-Tree, File I/O)*
+  * Файловая реляционная СУБД с нуля: собственный SQL-интерпретатор (DDL/DML), самобалансирующееся `B*+-дерево` (ускорение `SELECT ... WHERE` с `O(n)` до `O(log n)`) и `String Interning` (Flyweight).
+* **[E2EE Secure Messenger](https://github.com/Alezovv/e2ee-messenger-rc5-twofish)** *(C# / .NET, Multithreading, Cryptography)*
+  * Мессенджер со сквозным шифрованием и собственной криптобиблиотекой (RC5, Twofish, DES, DEAL, обмен ключами Диффи–Хеллмана, zero-retention бэкенд).
 * **[Rigid Body Interpolation & Simulation](https://github.com/Alezovv/Python_Project)** *(Python, NumPy, SciPy, OpenGL, PyBullet)*
-  * Аппроксимация и плавная интерполяция матриц трансформации твердого тела в однородных координатах + ML-регрессия для предикта промежуточных состояний.
+  * Интерполяция траекторий твёрдого тела в 3D и регрессионная модель для предсказания промежуточных состояний.
 
 ---
 
-### 🏆 Хакатоны и Достижения
+### 🏆 Хакатоны и достижения
 
-* **🥇 RosEltorg 2026** — *Интеллектуальный поиск закупок (Offline RAG)*
-  * Реализовал безопасный offline-пайплайн матчинга номенклатур на базе семантического вектора без утечки данных во внешние LLM-провайдеры.
-* **✈️ Авиахакатон 2025 (МАИ / Т1)** — *Трек «Системный взлёт»*
-  * Проектирование отказоустойчивой high-load архитектуры в условиях ограниченного времени.
+* **RosEltorg 2026** — разработал прототип offline RAG-пайплайна для семантического сопоставления тысяч позиций номенклатуры с тендерами.
+* **Авиахакатон 2025 (МАИ / Т1)** — трек «Системный взлёт»: проектирование отказоустойчивой архитектуры высоконагруженного сервиса в сжатые сроки.
 
 ---
 
-### 🧩 Алгоритмическая подготовка & Статистика
+### 🧩 Алгоритмическая подготовка и статистика
 
 <p align="center">
   <a href="https://github.com/Alezovv/neetcode-submissions-kd2q4x92">
@@ -91,8 +94,8 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Alezovv&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Alezovv&layout=compact&theme=radical&langs_count=6" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Alezovv&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Alezovv&layout=compact&theme=radical&langs_count=6" alt="Top Languages" />
 </p>
 
 ---
@@ -101,5 +104,4 @@
 
 * **Telegram:** [@alezovv](https://t.me/alezovv)
 * **Email:** [alezovv2523@gmail.com](mailto:alezovv2523@gmail.com)
-* **GitHub:** [github.com/Alezovv](https://github.com/Alezovv)
 * **Локация:** Москва (UTC+3)
